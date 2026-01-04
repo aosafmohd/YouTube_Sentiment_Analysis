@@ -1,0 +1,16 @@
+# Virtual environments
+venv/
+.venv/
+YCSentimentAnalysis/venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# ML model files
+*.sav
+*.pkl
+*.joblib
+
+# IDE
+.idea/

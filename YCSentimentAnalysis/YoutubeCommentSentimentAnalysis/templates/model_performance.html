@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <title>Youtube Comments Sentiment Analysis</title>
+</head>
+<style>
+    body{
+        background-color: lightgray;
+    }
+     .header {
+     background-color: cornflowerblue; /* Green theme */
+     padding: 20px;
+     color: white;
+     display: flex;
+     align-items: center;
+     justify-content: space-between; /* Ensure logo is left and text is centered */
+    }
+    .header h1 {
+    flex-grow: 1; /* Allow text to fill available space */
+    font-size: 28px;
+    font-weight: 600; /* Bold header text */
+    text-align: center; /* Center align text */
+    }
+    .navbar {
+    background-color: indianred; /* Brown navbar */
+    }
+    .navbar a {
+        color: white;
+        font-weight:bold;
+    }
+</style>
+<body>
+   <div class="header">
+     <h1>Sentiment Analysis of YouTube Comments Using Machine Learning Algorithm</h1><br />
+  </div>
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container-fluid ms-auto">
+        <ul class="navbar-nav justify-content-end">
+            <li class="nav-item">
+                <a class="nav-link d-inline" href="{{ url_for('admin_bp.logout') }}">LOGOUT</a>
+
+            </li>
+        </ul>
+    </div>
+  </nav>
+
+  <div class="container mt-5" >
+    <div class="row">
+      <div class="col">
+        <div class="card">
+          <div class="card-body" style="background-color: beige">
+            <h5 class="card-title">Classification Report</h5>
+            <div class="input-group mb-3">
+                <img src="../static/vis/rf_clf.jpg" style="width: 600px; height: 350px;"/>
+            </div>
+              <br>
+               <h5 class="card-title">Confusion Matrix</h5>
+            <div class="input-group mb-3">
+                <img src="../static/vis/rf_cnf.jpg" style="width: 320px; height: 240px;"/>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+</body>
+</html>

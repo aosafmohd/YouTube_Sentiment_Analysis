@@ -1,0 +1,10 @@
+numpy
+matplotlib
+pandas
+nltk
+seaborn
+joblib
+scikit-learn
+flask
+pymongo
+youtube-comment-downloader

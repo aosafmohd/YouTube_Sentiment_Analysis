@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <title>Youtube Comments Sentiment Analysis</title>
+</head>
+<style>
+    body{
+        background-color: lightgray;
+    }
+     .header {
+     background-color: cornflowerblue; /* Green theme */
+     padding: 20px;
+     color: white;
+     display: flex;
+     align-items: center;
+     justify-content: space-between; /* Ensure logo is left and text is centered */
+    }
+    .header h1 {
+    flex-grow: 1; /* Allow text to fill available space */
+    font-size: 28px;
+    font-weight: 600; /* Bold header text */
+    text-align: center; /* Center align text */
+    }
+    .navbar {
+    background-color: indianred; /* Brown navbar */
+    }
+    .navbar a {
+        color: white;
+        font-weight:bold;
+    }
+    .login-box {
+      max-width: 400px;
+      background: #fff;
+      margin: 5% auto;
+      padding: 2rem;
+      border-radius: 15px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    }
+    .btn-login {
+      background-color: indianred;
+      color: white;
+      border: none;
+      border-radius: 50px;
+      padding: 10px 20px;
+      transition: 0.3s ease;
+    }
+    .btn-login:hover {
+      background-color: #34495e;
+      transform: scale(1.03);
+        color: white;
+    }
+</style>
+<body>
+   <div class="header">
+     <h1>Machine Learning Algorithms for Sentiment Analysis of YouTube Comments</h1><br />
+  </div>
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container-fluid ms-auto">
+        <ul class="navbar-nav justify-content-end">
+            <li class="nav-item">
+                <a class="nav-link d-inline" href="{{ url_for('admin_bp.admin') }}">ADMIN</a>
+                <a class="nav-link d-inline" href="{{ url_for('user_bp.user') }}">USER</a>
+            </li>
+        </ul>
+    </div>
+  </nav>
+
+  <div class="container mt-5" >
+    <div class="row">
+      <div class="col">
+        <div class="card">
+          <div class="card-body" style="background-color: beige">
+              <div><h3 style="color: darkblue; text-align: center">USER LOGIN</h3></div>
+            <div class="login-box">
+                 <form action="http://localhost:5000/user_home" method="post">
+                  <div class="mb-3">
+                    <label for="adminUser" class="form-label">Username</label>
+                    <input type="text" class="form-control" name="adminUser" required />
+                  </div>
+                  <div class="mb-3">
+                    <label for="adminPass" class="form-label">Password</label>
+                    <input type="password" class="form-control" name="adminPass" required />
+                  </div>
+                  <button type="submit" class="btn btn-login w-100">Login</button>
+                </form>
+              </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+</body>
+</html>
